@@ -1,1 +1,2 @@
-Welcome to the yeramdri-web-project wiki!
+# Clone
+    git clone https://github.com/livelikeabel/yeramdri-web-project/
